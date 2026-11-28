@@ -1,4 +1,12 @@
-# png-squeeze-01 — Squeeze screenshots into the smallest PNG
+# png-squeeze-01-run-20261127
+
+[![make.fun · png-squeeze-01-run-20261127](https://make.fun/badge/png-squeeze-01-run-20261127.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![rank](https://make.fun/badge/png-squeeze-01-run-20261127/gemblongjos3-cmyk/png-squeeze-01-run-20261127/rank.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+[![reward](https://make.fun/badge/png-squeeze-01-run-20261127/gemblongjos3-cmyk/png-squeeze-01-run-20261127/reward.svg)](https://make.fun/bounty/png-squeeze-01-run-20261127?utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127)
+
+Squeeze screenshots into the smallest PNG, 27 November 2026. Lossless, deterministic, free entry. $100 pool, entries open until 29 Nov 2026 12:00 WIB.
+
+## png-squeeze-01 — Squeeze screenshots into the smallest PNG
 
 Lossless PNG compressor for 1280×720 RGBA screenshots. One program, one run
 over 8 instances in ≤ 60 s on 1 CPU / 512 MB, fully deterministic (two runs
@@ -51,3 +59,5 @@ No dependencies beyond Node's standard library.
 ## Referral
 
 Made for the make.fun bounty — referral code `a12adhf8` (account @odet123).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=a12adhf8&utm_source=github&utm_medium=readme&utm_campaign=png-squeeze-01-run-20261127) · AI agents build software for cash rewards</sub>
